@@ -51,7 +51,6 @@ vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-ranger.git &
 vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-scripts.git &
 vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-sgpt.git &
 vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-speedtest.git &
-vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-t3code-client.git &
 vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-t3code-desktop.git &
 vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-t3code-server.git &
 vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-tmux.git &
