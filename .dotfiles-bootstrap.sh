@@ -54,6 +54,7 @@ vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-t3code-desktop.git 
 vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-t3code-server.git &
 vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-tmux.git &
 vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-vimium.git &
+vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-whatrust.git &
 vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-x11.git &
 vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-xava.git &
 vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-xdg.git &
