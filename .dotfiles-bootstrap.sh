@@ -29,7 +29,6 @@ vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-grc.git &
 vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-gtk.git &
 vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-htop.git &
 vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-i3.git &
-vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-jobber.git &
 vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-kde.git &
 vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-ksnip.git &
 vcsh clone https://sabrehagen@github.com/sabrehagen/dotfiles-less.git &
