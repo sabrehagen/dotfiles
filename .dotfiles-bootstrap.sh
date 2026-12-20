@@ -72,18 +72,9 @@ zsh -c "source $HOME/.zshrc"
 vcsh dotfiles-pcmanfm ls-files $HOME | \
   xargs -n 1 vcsh dotfiles-pcmanfm update-index --assume-unchanged
 
-# Start an x server for applications that require one to function (e.g. wal)
-export DISPLAY=:2
-vncserver $DISPLAY \
-  -autokill \
-  -SecurityTypes none
-
 # Generate wal cache for all wallpapers
 find $HOME/.local/share/wallpapers |
   xargs -n 1 -P0 $HOME/.local/bin/wal -e -n -s -t --saturate 0.3 -i 2>/dev/null
 
 # Install vs code wal extension
 yarn --cwd /opt/vscode-wal install-extension
-
-# Terminate x server
-vncserver -kill $DISPLAY || true
